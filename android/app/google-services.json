@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "641976518440",
+    "project_id": "meet-d9daf",
+    "storage_bucket": "meet-d9daf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641976518440:android:0260cc5d896d116b0df21d",
+        "android_client_info": {
+          "package_name": "com.example.meetv0"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "641976518440-dq3uejap4ar6luppd21eepe2ocr6mr81.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.meetv0",
+            "certificate_hash": "6919664bc8e2168fb20368a4ae68de898e266c8c"
+          }
+        },
+        {
+          "client_id": "641976518440-1offl6cqvsc7495s83im0k8pja1na90m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdOj48B2NFopBUTPJ9V50UiwzliIM6zUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "641976518440-1offl6cqvsc7495s83im0k8pja1na90m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "641976518440-8ue2o0dukeqr4g4r3jul9epuphqhe09m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.meetv0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
